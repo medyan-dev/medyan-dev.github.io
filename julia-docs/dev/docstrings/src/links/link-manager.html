@@ -350,7 +350,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div class="callout-body-container">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode julia code-with-copy"><code class="sourceCode julia"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">get_directions</span>(c<span class="op">::</span><span class="dt">Context</span>, x<span class="op">::</span><span class="dt">Union{Tag, Place}</span>)<span class="op">::</span><span class="dt">SVector{N, SVector{3, Float64}}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Return the directions of <code>x</code>. <code>N</code> is from <a href="../../../docstrings/medyan.num_directions-89697a0fca8de12f.html"><code>num_directions</code></a>. Throw an error if <code>x</code> doesn’t exist.</p>
+<p>Return the directions of <code>x</code>. <code>N</code> is from <a href="../../../docstrings/medyan.num_directions-89697a0fca8de12f.html"><code>num_directions</code></a>. On a filament, the first is the tangent, toward the plus end, and the second is the material vector, from the axis to the outside. Throw an error if <code>x</code> doesn’t exist.</p>
 </div>
 </div>
 </div>
